@@ -1,0 +1,12 @@
+{
+  "catalogue": "JAL",
+  "timestamp": "20251111_023129",
+  "total_products": 4226,
+  "accuracy": 0.9976019184652278,
+  "precision": 0.9960159362549801,
+  "recall": 0.9960159362549801,
+  "f1": 0.9960159362549801,
+  "roc_auc": 0.9987767625894365,
+  "tobit_success": false,
+  "tobit_method": "hurdle"
+}
